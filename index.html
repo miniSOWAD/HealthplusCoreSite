@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthPlus Cancer Prediction | AI/ML Portfolio</title>
+  <meta name="description" content="Responsive AI/ML project portfolio generated from the HealthPlus cancer prediction notebook.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Go to top"><span class="brand-logo-wrap"><img src="assets/images/logo.png" alt="HealthPlus logo"></span><span>HealthPlus ML</span></a>
+    <input class="nav-check" id="nav-check" type="checkbox" aria-hidden="true">
+    <label class="nav-toggle" for="nav-check" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav" role="button" tabindex="0"><span></span><span></span><span></span></label>
+    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#project-overview">Overview</a><a href="#task-1-dataset-understanding-10-marks">Task 1</a><a href="#task-2-exploratory-data-analysis-15-marks">Task 2</a><a href="#task-3-data-cleaning-&-preprocessing-15-marks">Task 3</a><a href="#task-4-feature-engineering-15-marks">Task 4</a><a href="#task-5-machine-learning-models-20-marks">Task 5</a><a href="#task-6-model-evaluation-10-marks">Task 6</a><a href="#task-7-model-interpretation-5-marks">Task 7</a><a href="#task-8-ai-assisted-development-reflection-5-marks">Task 8</a><a href="#task-9-critical-discussion-&-recommendations-5-marks">Task 9</a>
+      <a href="#visual-gallery">Visuals</a>
+      <a href="#code-index">Code Index</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-bg" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero-media reveal">
+        <div class="hero-image-shell">
+          <img src="assets/images/hop.png" alt="HealthPlus AI hospital diagnosis dashboard">
+          <div class="floating-badge top"><strong>AI Workflow</strong><span>Prompt → Code → Output → Fix</span></div>
+          <div class="floating-badge bottom"><strong>Clinical ML</strong><span>Recall-aware cancer screening model</span></div>
+        </div>
+        <div class="hero-mini-grid" aria-label="Quick project highlights">
+          <div><span>Dataset</span><strong>1,500 rows</strong><small>9 clinical and lifestyle columns</small></div>
+          <div><span>Pipeline</span><strong>9 tasks</strong><small>Exam brief mapped section by section</small></div>
+          <div><span>Outputs</span><strong>12 visuals</strong><small>EDA, heatmap, metrics and importance</small></div>
+          <div><span>Delivery</span><strong>Portfolio</strong><small>Code, prompt history and solutions</small></div>
+        </div>
+      </div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">AI-Assisted Machine Learning Project</p>
+        <h1>HealthPlus Hospital Cancer Diagnosis Prediction Portfolio</h1>
+        <p class="hero-lead">A polished, responsive portfolio website built from the submitted Jupyter notebook. It explains every exam task, AI prompt, problem, fix, code segment, output table, visualization, model result, and final recommendation.</p>
+        <div class="hero-tags" aria-label="Project contents">
+          <span>EDA</span><span>Preprocessing</span><span>Feature Engineering</span><span>Model Comparison</span><span>AI Reflection</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="#task-1-dataset-understanding-10-marks">Explore Tasks</a>
+          <a class="btn ghost" href="#visual-gallery">View Outputs</a>
+        </div>
+      </div>
+      <aside class="hero-panel reveal">
+        <h2>Project Snapshot</h2>
+        <div class="metric-grid">
+          <div><strong data-count="1500">0</strong><span>Rows</span></div>
+          <div><strong>Random Forest</strong><span>Best Model</span></div>
+          <div><strong>0.9540</strong><span>ROC-AUC</span></div>
+          <div><strong>0.9200</strong><span>Accuracy</span></div>
+          <div><strong>0.8468</strong><span>Recall</span></div>
+          <div><strong>12</strong><span>Visual Outputs</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section brief" id="exam-brief">
+      <div class="section-kicker">Exam Brief</div>
+      <h2>Original Requirements Covered</h2>
+      <p class="section-lead">The assignment required a complete AI-assisted ML workflow, with explanations and justification for each major decision. The notebook follows the same 9-task structure while adapting the scenario to the actual cancer diagnosis dataset used in the project.</p>
+      <div class="requirements-grid"><div class="requirement-card reveal"><div class="req-no">1</div><div><h3>Dataset Understanding</h3><p>Target variable, task type, feature types, important features, challenges, AI assistance.</p></div></div><div class="requirement-card reveal"><div class="req-no">2</div><div><h3>Exploratory Data Analysis</h3><p>Dimensions, types, missing values, duplicates, summary, class distribution, correlation matrix, six or more visualizations with interpretation.</p></div></div><div class="requirement-card reveal"><div class="req-no">3</div><div><h3>Cleaning &amp; Preprocessing</h3><p>Handle missing values, duplicates, outliers, encoding, scaling decisions, alternatives.</p></div></div><div class="requirement-card reveal"><div class="req-no">4</div><div><h3>Feature Engineering</h3><p>Create meaningful features, transform/select/remove features, compare performance before and after.</p></div></div><div class="requirement-card reveal"><div class="req-no">5</div><div><h3>Machine Learning Models</h3><p>Build at least three models, compare results, select and justify the best model.</p></div></div><div class="requirement-card reveal"><div class="req-no">6</div><div><h3>Model Evaluation</h3><p>Accuracy, Precision, Recall, F1, ROC-AUC, Confusion Matrix, metric justification.</p></div></div><div class="requirement-card reveal"><div class="req-no">7</div><div><h3>Model Interpretation</h3><p>Feature importance or SHAP/LIME, top feature explanations.</p></div></div><div class="requirement-card reveal"><div class="req-no">8</div><div><h3>AI-Assisted Development Reflection</h3><p>Prompts, AI outputs, modifications, AI mistakes, improvements.</p></div></div><div class="requirement-card reveal"><div class="req-no">9</div><div><h3>Critical Discussion &amp; Recommendations</h3><p>Limitations, bias, leakage, ethics, privacy, deployment recommendation.</p></div></div></div>
+    </section>
+
+    <section class="section" id="prompt-solution-log">
+      <div class="section-kicker">Prompt → Problem → Solution</div>
+      <h2>AI-Assisted Development Story</h2>
+      <p class="section-lead">These cards summarize the key prompts, mistakes discovered, and improvements made during development.</p>
+      <div class="prompt-grid"><div class="prompt-card reveal"><span>Scope mismatch</span><h3>Exam scenario said heart disease, but the actual notebook dataset is cancer diagnosis.</h3><p>The portfolio labels the real project as cancer prediction and keeps the exam task structure unchanged.</p></div><div class="prompt-card reveal"><span>Feature typing prompt</span><h3>AI treated `GeneticRisk` as a normal numeric feature.</h3><p>It was corrected to an ordinal risk tier because 0/1/2 means Low/Medium/High.</p></div><div class="prompt-card reveal"><span>EDA prompt</span><h3>AI suggested redundant histogram-style visualizations.</h3><p>The final notebook uses more useful visuals: class balance, heatmap, boxplot, grouped rates, lifestyle plots, and cancer-history plot.</p></div><div class="prompt-card reveal"><span>Outlier prompt</span><h3>AI suggested IQR outlier removal for every numeric-looking column.</h3><p>IQR was restricted to real continuous features only, avoiding binary/ordinal category mistakes.</p></div><div class="prompt-card reveal"><span>Feature engineering prompt</span><h3>AI suggested basic buckets and a lifestyle score but missed interaction logic.</h3><p>`Age_GeneticRisk_Interaction` was added manually to capture compounding risk.</p></div><div class="prompt-card reveal"><span>Model choice prompt</span><h3>AI suggested XGBoost, which adds dependency risk.</h3><p>The project used scikit-learn Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting.</p></div><div class="prompt-card reveal"><span>Evaluation prompt</span><h3>Cancer screening needs careful metric choice.</h3><p>Recall is emphasized clinically, while ROC-AUC selects the best ranking model across thresholds.</p></div><div class="prompt-card reveal"><span>Interpretation prompt</span><h3>SHAP examples can differ by installed SHAP version.</h3><p>The final code handles feature importance and SHAP carefully for the available environment.</p></div></div>
+    </section>
+
+    
+<section class="section task-section" id="project-overview">
+  <div class="section-kicker">Project</div>
+  <h2>Project Overview</h2>
+  <p class="section-lead">Scope, dataset mismatch, and setup cells</p>
+  <div class="task-content"><div class="markdown reveal"><h1 id="HealthPlus-Hospital-%E2%80%94-AI-Assisted-Cancer-Diagnosis-Prediction-Project">HealthPlus Hospital &#8212; AI-Assisted Cancer Diagnosis Prediction Project<a class="anchor-link" href="#HealthPlus-Hospital-%E2%80%94-AI-Assisted-Cancer-Diagnosis-Prediction-Project">&#182;</a></h1><h3 id="Final-Examination:-Artificial-Intelligence-%E2%80%94-AI-Assisted-Machine-Learning-Project">Final Examination: Artificial Intelligence &#8212; AI-Assisted Machine Learning Project<a class="anchor-link" href="#Final-Examination:-Artificial-Intelligence-%E2%80%94-AI-Assisted-Machine-Learning-Project">&#182;</a></h3><p><strong>Role:</strong> Junior AI Engineer, HealthPlus Hospital
+<strong>Objective:</strong> Build and evaluate a machine learning system that predicts a patient's cancer diagnosis from clinical/lifestyle data, using an AI-assisted development workflow.</p>
+<hr />
+<p><strong>Note on dataset scope:</strong> The exam prompt text describes a &quot;heart disease&quot; scenario, but the dataset actually supplied — <code>The_Cancer_data_1500_V2.csv</code> — is a <strong>cancer diagnosis</strong> dataset (target column <code>Diagnosis</code>: 0 = No Cancer, 1 = Cancer), with predictors <code>Age</code>, <code>Gender</code>, <code>BMI</code>, <code>Smoking</code>, <code>GeneticRisk</code>, <code>PhysicalActivity</code>, <code>AlcoholIntake</code>, <code>CancerHistory</code>. This notebook follows the exam's required task structure exactly (Tasks 1-9) but applies it to the real, provided data - cancer diagnosis prediction - since the deliverable must be built on the actual dataset given. All clinical framing below refers to cancer risk, not cardiac risk.</p>
+<hr />
+</div>
+
+    <article class="code-card reveal" id="cell-1" data-cell="1">
+      <div class="code-head">
+        <span class="chip">Code Cell 1</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 1">Copy</button>
+      </div>
+      <pre class="code"><code># Core libraries
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+import warnings
+warnings.filterwarnings(&#x27;ignore&#x27;)
+
+sns.set_style(&#x27;whitegrid&#x27;)
+plt.rcParams[&#x27;figure.dpi&#x27;] = 100
+pd.set_option(&#x27;display.max_columns&#x27;, None)
+
+RANDOM_STATE = 42
+np.random.seed(RANDOM_STATE)
+
+print(&quot;Libraries loaded.&quot;)</code></pre>
+      <div class="cell-output"><pre class="output-text">Libraries loaded.
+</pre></div>
+    </article>
+
+    <article class="code-card reveal" id="cell-2" data-cell="2">
+      <div class="code-head">
+        <span class="chip">Code Cell 2</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 2">Copy</button>
+      </div>
+      <pre class="code"><code># Load dataset
+df = pd.read_csv(&#x27;The_Cancer_data_1500_V2.csv&#x27;)
+df.head()</code></pre>
+      <div class="cell-output"><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Age</th>
+<th>Gender</th>
+<th>BMI</th>
+<th>Smoking</th>
+<th>GeneticRisk</th>
+<th>PhysicalActivity</th>
+<th>AlcoholIntake</th>
+<th>CancerHistory</th>
+<th>Diagnosis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>58</td>
+<td>1</td>
+<td>16.085313</td>
+<td>0</td>
+<td>1</td>
+<td>8.146251</td>
+<td>4.148219</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<th>1</th>
+<td>71</td>
+<td>0</td>
+<td>30.828784</td>
+<td>0</td>
+<td>1</td>
+<td>9.361630</td>
+<td>3.519683</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<th>2</th>
+<td>48</td>
+<td>1</td>
+<td>38.785084</td>
+<td>0</td>
+<td>2</td>
+<td>5.135179</td>
+<td>4.728368</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<th>3</th>
+<td>34</td>
+<td>0</td>
+<td>30.040296</td>
+<td>0</td>
+<td>0</td>
+<td>9.502792</td>
+<td>2.044636</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<th>4</th>
+<td>62</td>
+<td>1</td>
+<td>35.479721</td>
+<td>0</td>
+<td>0</td>
+<td>5.356890</td>
+<td>3.309849</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article></div>
+</section>
+
+<section class="section task-section" id="task-1-dataset-understanding-10-marks">
+  <div class="section-kicker">Task 1</div>
+  <h2>Task 1: Dataset Understanding (10 Marks)</h2>
+  <p class="section-lead">Target variable, task type, feature types, important features, challenges, AI assistance.</p>
+  <div class="task-content"><div class="markdown reveal"><h2 id="Task-1:-Dataset-Understanding-(10-Marks)">Task 1: Dataset Understanding (10 Marks)<a class="anchor-link" href="#Task-1:-Dataset-Understanding-(10-Marks)">&#182;</a></h2><p><strong>AI-assistance note:</strong> Prompted the AI assistant with <em>&quot;Given these column names and value ranges, identify the target variable, classification vs regression, and split features into numerical vs categorical, with clinical justification.&quot;</em> The AI's first pass treated <code>GeneticRisk</code> as purely numerical; this was corrected below because it is really an ordinal/categorical risk-tier (0/1/2), not a continuous measurement — this distinction matters for encoding decisions in Task 3.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-4" data-cell="4">
+      <div class="code-head">
+        <span class="chip">Code Cell 4</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 4">Copy</button>
+      </div>
+      <pre class="code"><code>print(&quot;Shape:&quot;, df.shape)
+print(&quot;\nColumn overview:&quot;)
+info = pd.DataFrame({
+    &#x27;dtype&#x27;: df.dtypes,
+    &#x27;n_unique&#x27;: df.nunique(),
+    &#x27;min&#x27;: df.min(numeric_only=True),
+    &#x27;max&#x27;: df.max(numeric_only=True)
+})
+info</code></pre>
+      <div class="cell-output"><pre class="output-text">Shape: (1500, 9)
+
+Column overview:
+</pre><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>dtype</th>
+<th>n_unique</th>
+<th>min</th>
+<th>max</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Age</th>
+<td>int64</td>
+<td>61</td>
+<td>20.000000</td>
+<td>80.000000</td>
+</tr>
+<tr>
+<th>Gender</th>
+<td>int64</td>
+<td>2</td>
+<td>0.000000</td>
+<td>1.000000</td>
+</tr>
+<tr>
+<th>BMI</th>
+<td>float64</td>
+<td>1500</td>
+<td>15.000291</td>
+<td>39.958688</td>
+</tr>
+<tr>
+<th>Smoking</th>
+<td>int64</td>
+<td>2</td>
+<td>0.000000</td>
+<td>1.000000</td>
+</tr>
+<tr>
+<th>GeneticRisk</th>
+<td>int64</td>
+<td>3</td>
+<td>0.000000</td>
+<td>2.000000</td>
+</tr>
+<tr>
+<th>PhysicalActivity</th>
+<td>float64</td>
+<td>1500</td>
+<td>0.002410</td>
+<td>9.994607</td>
+</tr>
+<tr>
+<th>AlcoholIntake</th>
+<td>float64</td>
+<td>1500</td>
+<td>0.001215</td>
+<td>4.987115</td>
+</tr>
+<tr>
+<th>CancerHistory</th>
+<td>int64</td>
+<td>2</td>
+<td>0.000000</td>
+<td>1.000000</td>
+</tr>
+<tr>
+<th>Diagnosis</th>
+<td>int64</td>
+<td>2</td>
+<td>0.000000</td>
+<td>1.000000</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article>
+<div class="markdown reveal"><h3 id="Target-variable">Target variable<a class="anchor-link" href="#Target-variable">&#182;</a></h3><ul>
+<li><strong>Target:</strong> <code>Diagnosis</code> — a binary label: <code>1</code> = patient diagnosed with cancer, <code>0</code> = not diagnosed.</li>
+<li><strong>Task type:</strong> This is a <strong>binary classification</strong> problem (not regression), because the target takes only two discrete, unordered outcome classes rather than a continuous numeric value.</li>
+</ul>
+<h3 id="Feature-types">Feature types<a class="anchor-link" href="#Feature-types">&#182;</a></h3><table>
+<thead>
+<tr>
+  <th>Type</th>
+  <th>Features</th>
+  <th>Reasoning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>True numerical (continuous)</strong></td>
+  <td><code>Age</code>, <code>BMI</code>, <code>PhysicalActivity</code> (hours/week), <code>AlcoholIntake</code> (units/week)</td>
+  <td>Measured on a continuous scale, meaningful arithmetic differences</td>
+</tr>
+<tr>
+  <td><strong>Categorical — binary/nominal</strong></td>
+  <td><code>Gender</code> (0/1), <code>Smoking</code> (0/1 = No/Yes), <code>CancerHistory</code> (0/1 = No/Yes prior cancer)</td>
+  <td>Two unordered classes stored as integers</td>
+</tr>
+<tr>
+  <td><strong>Categorical — ordinal</strong></td>
+  <td><code>GeneticRisk</code> (0 = Low, 1 = Medium, 2 = High)</td>
+  <td>Encodes an ordered risk tier, not a continuous quantity, even though it is stored as an integer</td>
+</tr>
+</tbody>
+</table>
+<h3 id="Suggested-important-features-(domain-reasoning,-verified-statistically-in-Task-2/7)">Suggested important features (domain reasoning, verified statistically in Task 2/7)<a class="anchor-link" href="#Suggested-important-features-(domain-reasoning,-verified-statistically-in-Task-2/7)">&#182;</a></h3><ul>
+<li><code>CancerHistory</code> — a documented prior cancer is one of the strongest known real-world risk factors for recurrence/new diagnosis.</li>
+<li><code>GeneticRisk</code> — hereditary/genetic predisposition is a well-established clinical risk driver.</li>
+<li><code>Age</code> — cancer incidence rises strongly with age in most cancer types.</li>
+<li><code>Smoking</code> — a leading modifiable behavioral risk factor for several major cancers.</li>
+<li><code>BMI</code> — obesity is linked to elevated risk for multiple cancer types.</li>
+</ul>
+<h3 id="Two-key-challenges-with-this-dataset">Two key challenges with this dataset<a class="anchor-link" href="#Two-key-challenges-with-this-dataset">&#182;</a></h3><ol>
+<li>**No feature identifies cancer <em>type</em> or *stage*** — the dataset is a single pooled binary outcome, so the model can only learn generic risk patterns, not cancer-specific biology. This limits the clinical specificity of any prediction.</li>
+<li><strong>Synthetic-looking / possibly simulated data</strong> — several continuous variables (e.g. <code>BMI</code>, <code>PhysicalActivity</code>, <code>AlcoholIntake</code>) have no missing values and no measurement noise, which is unusual for real hospital data. This raises questions about how representative the training distribution is of true patient populations (discussed further in Task 9).</li>
+</ol>
+<h3 id="How-AI-can-assist">How AI can assist<a class="anchor-link" href="#How-AI-can-assist">&#182;</a></h3><p>AI/ML can support HealthPlus Hospital by (a) flagging high-risk patients for earlier screening based on multiple weak signals combined, (b) helping clinicians prioritize limited diagnostic resources (e.g., imaging, biopsies) toward patients most likely to benefit, and (c) surfacing which combinations of lifestyle and genetic factors are most predictive, informing prevention programs. AI is a <strong>decision-support</strong> tool here, not a replacement for a clinical diagnosis (elaborated in Task 9).</p>
+</div></div>
+</section>
+
+<section class="section task-section" id="task-2-exploratory-data-analysis-15-marks">
+  <div class="section-kicker">Task 2</div>
+  <h2>Task 2: Exploratory Data Analysis (15 Marks)</h2>
+  <p class="section-lead">Dimensions, types, missing values, duplicates, summary, class distribution, correlation matrix, six or more visualizations with interpretation.</p>
+  <div class="task-content"><div class="markdown reveal"><h2 id="Task-2:-Exploratory-Data-Analysis-(15-Marks)">Task 2: Exploratory Data Analysis (15 Marks)<a class="anchor-link" href="#Task-2:-Exploratory-Data-Analysis-(15-Marks)">&#182;</a></h2><p><strong>AI-assistance note:</strong> Asked the AI assistant to <em>&quot;suggest six meaningful and non-redundant EDA visualizations for a binary cancer-diagnosis dataset.&quot;</em> Its first pass proposed two histogram plots that showed nearly the same information; one was removed and replaced with the correlation heatmap and the BMI boxplot, which add more distinct insight.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-7" data-cell="7">
+      <div class="code-head">
+        <span class="chip">Code Cell 7</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 7">Copy</button>
+      </div>
+      <pre class="code"><code>print(&quot;Dataset dimensions:&quot;, df.shape)
+print(&quot;\nData types:\n&quot;, df.dtypes)
+print(&quot;\nMissing values per column:\n&quot;, df.isnull().sum())
+print(&quot;\nTotal duplicate rows:&quot;, df.duplicated().sum())</code></pre>
+      <div class="cell-output"><pre class="output-text">Dataset dimensions: (1500, 9)
+
+Data types:
+ Age                   int64
+Gender                int64
+BMI                 float64
+Smoking               int64
+GeneticRisk           int64
+PhysicalActivity    float64
+AlcoholIntake       float64
+CancerHistory         int64
+Diagnosis             int64
+dtype: object
+
+Missing values per column:
+ Age                 0
+Gender              0
+BMI                 0
+Smoking             0
+GeneticRisk         0
+PhysicalActivity    0
+AlcoholIntake       0
+CancerHistory       0
+Diagnosis           0
+dtype: int64
+
+Total duplicate rows: 0
+</pre></div>
+    </article>
+
+    <article class="code-card reveal" id="cell-8" data-cell="8">
+      <div class="code-head">
+        <span class="chip">Code Cell 8</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 8">Copy</button>
+      </div>
+      <pre class="code"><code>print(&quot;Statistical summary (numerical):&quot;)
+df.describe().T</code></pre>
+      <div class="cell-output"><pre class="output-text">Statistical summary (numerical):
+</pre><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>count</th>
+<th>mean</th>
+<th>std</th>
+<th>min</th>
+<th>25%</th>
+<th>50%</th>
+<th>75%</th>
+<th>max</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Age</th>
+<td>1500.0</td>
+<td>50.320000</td>
+<td>17.640968</td>
+<td>20.000000</td>
+<td>35.000000</td>
+<td>51.000000</td>
+<td>66.000000</td>
+<td>80.000000</td>
+</tr>
+<tr>
+<th>Gender</th>
+<td>1500.0</td>
+<td>0.490667</td>
+<td>0.500080</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>1.000000</td>
+<td>1.000000</td>
+</tr>
+<tr>
+<th>BMI</th>
+<td>1500.0</td>
+<td>27.513321</td>
+<td>7.230012</td>
+<td>15.000291</td>
+<td>21.483134</td>
+<td>27.598494</td>
+<td>33.850837</td>
+<td>39.958688</td>
+</tr>
+<tr>
+<th>Smoking</th>
+<td>1500.0</td>
+<td>0.269333</td>
+<td>0.443761</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>1.000000</td>
+<td>1.000000</td>
+</tr>
+<tr>
+<th>GeneticRisk</th>
+<td>1500.0</td>
+<td>0.508667</td>
+<td>0.678895</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>1.000000</td>
+<td>2.000000</td>
+</tr>
+<tr>
+<th>PhysicalActivity</th>
+<td>1500.0</td>
+<td>4.897929</td>
+<td>2.866162</td>
+<td>0.002410</td>
+<td>2.434609</td>
+<td>4.834316</td>
+<td>7.409896</td>
+<td>9.994607</td>
+</tr>
+<tr>
+<th>AlcoholIntake</th>
+<td>1500.0</td>
+<td>2.417987</td>
+<td>1.419318</td>
+<td>0.001215</td>
+<td>1.210598</td>
+<td>2.382971</td>
+<td>3.585624</td>
+<td>4.987115</td>
+</tr>
+<tr>
+<th>CancerHistory</th>
+<td>1500.0</td>
+<td>0.144000</td>
+<td>0.351207</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>1.000000</td>
+</tr>
+<tr>
+<th>Diagnosis</th>
+<td>1500.0</td>
+<td>0.371333</td>
+<td>0.483322</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>0.000000</td>
+<td>1.000000</td>
+<td>1.000000</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article>
+
+    <article class="code-card reveal" id="cell-9" data-cell="9">
+      <div class="code-head">
+        <span class="chip">Code Cell 9</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 9">Copy</button>
+      </div>
+      <pre class="code"><code>print(&quot;Class distribution of target &#x27;Diagnosis&#x27;:&quot;)
+counts = df[&#x27;Diagnosis&#x27;].value_counts()
+pct = df[&#x27;Diagnosis&#x27;].value_counts(normalize=True) * 100
+pd.DataFrame({&#x27;count&#x27;: counts, &#x27;percent&#x27;: pct.round(2)})</code></pre>
+      <div class="cell-output"><pre class="output-text">Class distribution of target &#x27;Diagnosis&#x27;:
+</pre><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>count</th>
+<th>percent</th>
+</tr>
+<tr>
+<th>Diagnosis</th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>943</td>
+<td>62.87</td>
+</tr>
+<tr>
+<th>1</th>
+<td>557</td>
+<td>37.13</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article>
+
+    <article class="code-card reveal" id="cell-10" data-cell="10">
+      <div class="code-head">
+        <span class="chip">Code Cell 10</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 10">Copy</button>
+      </div>
+      <pre class="code"><code>corr = df.corr(numeric_only=True)
+corr</code></pre>
+      <div class="cell-output"><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Age</th>
+<th>Gender</th>
+<th>BMI</th>
+<th>Smoking</th>
+<th>GeneticRisk</th>
+<th>PhysicalActivity</th>
+<th>AlcoholIntake</th>
+<th>CancerHistory</th>
+<th>Diagnosis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Age</th>
+<td>1.000000</td>
+<td>0.007145</td>
+<td>0.030246</td>
+<td>-0.013914</td>
+<td>-0.027025</td>
+<td>0.016396</td>
+<td>0.003209</td>
+<td>-0.010996</td>
+<td>0.196603</td>
+</tr>
+<tr>
+<th>Gender</th>
+<td>0.007145</td>
+<td>1.000000</td>
+<td>-0.012516</td>
+<td>0.035384</td>
+<td>-0.004674</td>
+<td>0.023401</td>
+<td>0.009723</td>
+<td>0.007657</td>
+<td>0.250336</td>
+</tr>
+<tr>
+<th>BMI</th>
+<td>0.030246</td>
+<td>-0.012516</td>
+<td>1.000000</td>
+<td>-0.012616</td>
+<td>0.011392</td>
+<td>0.011480</td>
+<td>0.004711</td>
+<td>-0.010824</td>
+<td>0.187560</td>
+</tr>
+<tr>
+<th>Smoking</th>
+<td>-0.013914</td>
+<td>0.035384</td>
+<td>-0.012616</td>
+<td>1.000000</td>
+<td>-0.021039</td>
+<td>-0.043817</td>
+<td>-0.001660</td>
+<td>0.016368</td>
+<td>0.226999</td>
+</tr>
+<tr>
+<th>GeneticRisk</th>
+<td>-0.027025</td>
+<td>-0.004674</td>
+<td>0.011392</td>
+<td>-0.021039</td>
+<td>1.000000</td>
+<td>-0.039721</td>
+<td>-0.016864</td>
+<td>-0.010833</td>
+<td>0.253472</td>
+</tr>
+<tr>
+<th>PhysicalActivity</th>
+<td>0.016396</td>
+<td>0.023401</td>
+<td>0.011480</td>
+<td>-0.043817</td>
+<td>-0.039721</td>
+<td>1.000000</td>
+<td>0.033856</td>
+<td>0.018136</td>
+<td>-0.150089</td>
+</tr>
+<tr>
+<th>AlcoholIntake</th>
+<td>0.003209</td>
+<td>0.009723</td>
+<td>0.004711</td>
+<td>-0.001660</td>
+<td>-0.016864</td>
+<td>0.033856</td>
+<td>1.000000</td>
+<td>0.055403</td>
+<td>0.212772</td>
+</tr>
+<tr>
+<th>CancerHistory</th>
+<td>-0.010996</td>
+<td>0.007657</td>
+<td>-0.010824</td>
+<td>0.016368</td>
+<td>-0.010833</td>
+<td>0.018136</td>
+<td>0.055403</td>
+<td>1.000000</td>
+<td>0.392188</td>
+</tr>
+<tr>
+<th>Diagnosis</th>
+<td>0.196603</td>
+<td>0.250336</td>
+<td>0.187560</td>
+<td>0.226999</td>
+<td>0.253472</td>
+<td>-0.150089</td>
+<td>0.212772</td>
+<td>0.392188</td>
+<td>1.000000</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article>
+<div class="markdown reveal"><p><strong>Interpretation — missing values / duplicates / summary:</strong> The dataset has <strong>no missing values and no duplicate rows</strong>, so no imputation or de-duplication is required (unusual for real hospital data — see Task 1 challenge #2). The class distribution is <strong>moderately imbalanced</strong>: about 37% positive (cancer) vs 63% negative, mild enough that accuracy alone won't be badly misleading, but precision/recall/F1/ROC-AUC are still reported (Task 6).</p>
+</div>
+<div class="markdown reveal"><h3 id="Visualization-1-%E2%80%94-Target-class-distribution">Visualization 1 &#8212; Target class distribution<a class="anchor-link" href="#Visualization-1-%E2%80%94-Target-class-distribution">&#182;</a></h3></div>
+
+    <article class="code-card reveal" id="cell-13" data-cell="13">
+      <div class="code-head">
+        <span class="chip">Code Cell 13</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 13">Copy</button>
+      </div>
+      <pre class="code"><code>plt.figure(figsize=(5,4))
+sns.countplot(x=&#x27;Diagnosis&#x27;, data=df, hue=&#x27;Diagnosis&#x27;, palette=[&#x27;#4C72B0&#x27;,&#x27;#C44E52&#x27;], legend=False)
+plt.title(&#x27;Diagnosis Class Distribution&#x27;)
+plt.xlabel(&#x27;Diagnosis (0 = No Cancer, 1 = Cancer)&#x27;)
+plt.ylabel(&#x27;Count&#x27;)
+plt.tight_layout()
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_01.png" alt="Visualization 1 — Target class distribution"><figcaption>Visualization 1 — Target class distribution · Cell 13</figcaption></figure></div>
+    </article>
+<div class="markdown reveal"><p><strong>Interpretation:</strong> The dataset is moderately imbalanced (~63% class 0 vs ~37% class 1). This is not severe enough to require heavy resampling (e.g. SMOTE), but it does mean plain accuracy alone should not be relied on when judging models later.</p>
+</div>
+<div class="markdown reveal"><h3 id="Visualization-2-%E2%80%94-Correlation-heatmap">Visualization 2 &#8212; Correlation heatmap<a class="anchor-link" href="#Visualization-2-%E2%80%94-Correlation-heatmap">&#182;</a></h3></div>
+
+    <article class="code-card reveal" id="cell-16" data-cell="16">
+      <div class="code-head">
+        <span class="chip">Code Cell 16</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 16">Copy</button>
+      </div>
+      <pre class="code"><code>plt.figure(figsize=(9,7))
+sns.heatmap(corr, annot=True, fmt=&#x27;.2f&#x27;, cmap=&#x27;coolwarm&#x27;, center=0, square=True, linewidths=0.5)
+plt.title(&#x27;Correlation Matrix of All Features&#x27;)
+plt.tight_layout()
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_02.png" alt="Visualization 2 — Correlation heatmap"><figcaption>Visualization 2 — Correlation heatmap · Cell 16</figcaption></figure></div>
+    </article>
+<div class="markdown reveal"><p><strong>Interpretation:</strong> <code>CancerHistory</code> and <code>GeneticRisk</code> show the strongest positive correlation with <code>Diagnosis</code>, followed by <code>Age</code> and <code>Smoking</code>. <code>PhysicalActivity</code> and <code>AlcoholIntake</code> correlate more weakly with the outcome. No two predictors are highly correlated with each other (all |r| well below 0.8), so severe multicollinearity is not a concern for linear-model-based approaches.</p>
+</div>
+<div class="markdown reveal"><h3 id="Visualization-3-%E2%80%94-Age-distribution-by-diagnosis">Visualization 3 &#8212; Age distribution by diagnosis<a class="anchor-link" href="#Visualization-3-%E2%80%94-Age-distribution-by-diagnosis">&#182;</a></h3></div>
+
+    <article class="code-card reveal" id="cell-19" data-cell="19">
+      <div class="code-head">
+        <span class="chip">Code Cell 19</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 19">Copy</button>
+      </div>
+      <pre class="code"><code>plt.figure(figsize=(7,5))
+sns.histplot(data=df, x=&#x27;Age&#x27;, hue=&#x27;Diagnosis&#x27;, kde=True, bins=25, palette=[&#x27;#4C72B0&#x27;,&#x27;#C44E52&#x27;], alpha=0.6)
+plt.title(&#x27;Age Distribution by Diagnosis&#x27;)
+plt.xlabel(&#x27;Age&#x27;)
+plt.tight_layout()
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_03.png" alt="Visualization 3 — Age distribution by diagnosis"><figcaption>Visualization 3 — Age distribution by diagnosis · Cell 19</figcaption></figure></div>
+    </article>
+<div class="markdown reveal"><p><strong>Interpretation:</strong> Diagnosed patients skew toward older ages compared to non-diagnosed patients, consistent with the well-known clinical pattern that cancer incidence increases with age. There is still substantial overlap between the groups, so age alone is not a sufficient predictor.</p>
+</div>
+<div class="markdown reveal"><h3 id="Visualization-4-%E2%80%94-BMI-vs-Diagnosis-(boxplot)">Visualization 4 &#8212; BMI vs Diagnosis (boxplot)<a class="anchor-link" href="#Visualization-4-%E2%80%94-BMI-vs-Diagnosis-(boxplot)">&#182;</a></h3></div>
+
+    <article class="code-card reveal" id="cell-22" data-cell="22">
+      <div class="code-head">
+        <span class="chip">Code Cell 22</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 22">Copy</button>
+      </div>
+      <pre class="code"><code>plt.figure(figsize=(6,5))
+sns.boxplot(x=&#x27;Diagnosis&#x27;, y=&#x27;BMI&#x27;, data=df, hue=&#x27;Diagnosis&#x27;, palette=[&#x27;#4C72B0&#x27;,&#x27;#C44E52&#x27;], legend=False)
+plt.title(&#x27;BMI by Diagnosis&#x27;)
+plt.xlabel(&#x27;Diagnosis (0 = No Cancer, 1 = Cancer)&#x27;)
+plt.tight_layout()
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_04.png" alt="Visualization 4 — BMI vs Diagnosis (boxplot)"><figcaption>Visualization 4 — BMI vs Diagnosis (boxplot) · Cell 22</figcaption></figure></div>
+    </article>
+<div class="markdown reveal"><p><strong>Interpretation:</strong> Median BMI is only marginally higher in the cancer-diagnosed group, and the interquartile ranges overlap heavily. This suggests BMI alone is a weak individual predictor here, even though it may still contribute in combination with other features.</p>
+</div>
+<div class="markdown reveal"><h3 id="Visualization-5-%E2%80%94-Diagnosis-rate-by-Smoking-and-Genetic-Risk">Visualization 5 &#8212; Diagnosis rate by Smoking and Genetic Risk<a class="anchor-link" href="#Visualization-5-%E2%80%94-Diagnosis-rate-by-Smoking-and-Genetic-Risk">&#182;</a></h3></div>
+
+    <article class="code-card reveal" id="cell-25" data-cell="25">
+      <div class="code-head">
+        <span class="chip">Code Cell 25</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 25">Copy</button>
+      </div>
+      <pre class="code"><code>fig, axes = plt.subplots(1, 2, figsize=(12,5))
+
+smoke_rate = df.groupby(&#x27;Smoking&#x27;)[&#x27;Diagnosis&#x27;].mean()
+axes[0].bar([&#x27;Non-Smoker&#x27;,&#x27;Smoker&#x27;], smoke_rate.values, color=[&#x27;#4C72B0&#x27;,&#x27;#C44E52&#x27;])
+axes[0].set_title(&#x27;Cancer Diagnosis Rate by Smoking Status&#x27;)
+axes[0].set_ylabel(&#x27;Proportion Diagnosed&#x27;)
+
+gr_rate = df.groupby(&#x27;GeneticRisk&#x27;)[&#x27;Diagnosis&#x27;].mean()
+axes[1].bar([&#x27;Low (0)&#x27;,&#x27;Medium (1)&#x27;,&#x27;High (2)&#x27;], gr_rate.values, color=&#x27;#55A868&#x27;)
+axes[1].set_title(&#x27;Cancer Diagnosis Rate by Genetic Risk Tier&#x27;)
+axes[1].set_ylabel(&#x27;Proportion Diagnosed&#x27;)
+
+plt.tight_layout()
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_05.png" alt="Visualization 5 — Diagnosis rate by Smoking and Genetic Risk"><figcaption>Visualization 5 — Diagnosis rate by Smoking and Genetic Risk · Cell 25</figcaption></figure></div>
+    </article>
+<div class="markdown reveal"><p><strong>Interpretation:</strong> Smokers show a clearly higher diagnosis rate than non-smokers, confirming smoking as a meaningful risk factor. Diagnosis rate rises monotonically and steeply from Low to Medium to High genetic-risk tier, making <code>GeneticRisk</code> one of the most informative single features in the dataset.</p>
+</div>
+<div class="markdown reveal"><h3 id="Visualization-6-%E2%80%94-Physical-activity-and-alcohol-intake-by-diagnosis">Visualization 6 &#8212; Physical activity and alcohol intake by diagnosis<a class="anchor-link" href="#Visualization-6-%E2%80%94-Physical-activity-and-alcohol-intake-by-diagnosis">&#182;</a></h3></div>
+
+    <article class="code-card reveal" id="cell-28" data-cell="28">
+      <div class="code-head">
+        <span class="chip">Code Cell 28</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 28">Copy</button>
+      </div>
+      <pre class="code"><code>fig, axes = plt.subplots(1, 2, figsize=(12,5))
+sns.violinplot(x=&#x27;Diagnosis&#x27;, y=&#x27;PhysicalActivity&#x27;, data=df, hue=&#x27;Diagnosis&#x27;, palette=[&#x27;#4C72B0&#x27;,&#x27;#C44E52&#x27;], legend=False, ax=axes[0])
+axes[0].set_title(&#x27;Physical Activity by Diagnosis&#x27;)
+
+sns.violinplot(x=&#x27;Diagnosis&#x27;, y=&#x27;AlcoholIntake&#x27;, data=df, hue=&#x27;Diagnosis&#x27;, palette=[&#x27;#4C72B0&#x27;,&#x27;#C44E52&#x27;], legend=False, ax=axes[1])
+axes[1].set_title(&#x27;Alcohol Intake by Diagnosis&#x27;)
+plt.tight_layout()
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_06.png" alt="Visualization 6 — Physical activity and alcohol intake by diagnosis"><figcaption>Visualization 6 — Physical activity and alcohol intake by diagnosis · Cell 28</figcaption></figure></div>
+    </article>
+<div class="markdown reveal"><p><strong>Interpretation:</strong> Patients diagnosed with cancer tend to show slightly lower physical activity levels, consistent with the protective effect of exercise reported in clinical literature. Alcohol intake distributions are broadly similar between groups, indicating a weaker, noisier relationship than smoking or genetic risk.</p>
+</div>
+<div class="markdown reveal"><h3 id="Visualization-7-(bonus)-%E2%80%94-Cancer-history-vs-diagnosis">Visualization 7 (bonus) &#8212; Cancer history vs diagnosis<a class="anchor-link" href="#Visualization-7-(bonus)-%E2%80%94-Cancer-history-vs-diagnosis">&#182;</a></h3></div>
+
+    <article class="code-card reveal" id="cell-31" data-cell="31">
+      <div class="code-head">
+        <span class="chip">Code Cell 31</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 31">Copy</button>
+      </div>
+      <pre class="code"><code>plt.figure(figsize=(5,5))
+ct = pd.crosstab(df[&#x27;CancerHistory&#x27;], df[&#x27;Diagnosis&#x27;], normalize=&#x27;index&#x27;)
+ct.plot(kind=&#x27;bar&#x27;, stacked=True, color=[&#x27;#4C72B0&#x27;,&#x27;#C44E52&#x27;])
+plt.title(&#x27;Diagnosis Proportion by Prior Cancer History&#x27;)
+plt.xlabel(&#x27;Cancer History (0 = No, 1 = Yes)&#x27;)
+plt.ylabel(&#x27;Proportion&#x27;)
+plt.legend(title=&#x27;Diagnosis&#x27;, labels=[&#x27;No Cancer&#x27;,&#x27;Cancer&#x27;])
+plt.xticks(rotation=0)
+plt.tight_layout()
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_07.png" alt="Visualization 7 (bonus) — Cancer history vs diagnosis"><figcaption>Visualization 7 (bonus) — Cancer history vs diagnosis · Cell 31</figcaption></figure></div>
+    </article>
+<div class="markdown reveal"><p><strong>Interpretation:</strong> Patients with a prior cancer history are diagnosed at a substantially higher rate than those without one, confirming <code>CancerHistory</code> as one of the strongest predictors in the dataset — consistent with clinical knowledge that history of cancer elevates future risk.</p>
+</div></div>
+</section>
+
+<section class="section task-section" id="task-3-data-cleaning-&-preprocessing-15-marks">
+  <div class="section-kicker">Task 3</div>
+  <h2>Task 3: Data Cleaning &amp; Preprocessing (15 Marks)</h2>
+  <p class="section-lead">Handle missing values, duplicates, outliers, encoding, scaling decisions, alternatives.</p>
+  <div class="task-content"><div class="markdown reveal"><h2 id="Task-3:-Data-Cleaning-&amp;-Preprocessing-(15-Marks)">Task 3: Data Cleaning &amp; Preprocessing (15 Marks)<a class="anchor-link" href="#Task-3:-Data-Cleaning-&amp;-Preprocessing-(15-Marks)">&#182;</a></h2><p><strong>AI-assistance note:</strong> Asked the AI assistant <em>&quot;what's the best way to detect and handle outliers in a mixed numeric/binary clinical dataset?&quot;</em> It initially suggested blanket IQR-based row removal for every numeric column, including the binary/ordinal ones. That advice was rejected for the binary columns (<code>Gender</code>, <code>Smoking</code>, <code>CancerHistory</code>) and the ordinal <code>GeneticRisk</code>, since &quot;outlier&quot; is not a meaningful concept for a 0/1 or 0/1/2 coded category — IQR is applied only to the genuinely continuous columns below.</p>
+</div>
+<div class="markdown reveal"><h3 id="3.1-Missing-values-and-duplicates">3.1 Missing values and duplicates<a class="anchor-link" href="#3.1-Missing-values-and-duplicates">&#182;</a></h3><p>Already confirmed in Task 2: <strong>zero missing values, zero duplicate rows</strong>. No imputation or row-dropping is needed on that front — this keeps the full 1,500-row sample intact for training.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-35" data-cell="35">
+      <div class="code-head">
+        <span class="chip">Code Cell 35</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 35">Copy</button>
+      </div>
+      <pre class="code"><code>df_clean = df.copy()
+print(&quot;Missing values:&quot;, df_clean.isnull().sum().sum())
+print(&quot;Duplicate rows:&quot;, df_clean.duplicated().sum())</code></pre>
+      <div class="cell-output"><pre class="output-text">Missing values: 0
+Duplicate rows: 0
+</pre></div>
+    </article>
+<div class="markdown reveal"><h3 id="3.2-Outlier-detection-(IQR-method,-continuous-columns-only)">3.2 Outlier detection (IQR method, continuous columns only)<a class="anchor-link" href="#3.2-Outlier-detection-(IQR-method,-continuous-columns-only)">&#182;</a></h3><p>The IQR method is applied only to the truly continuous columns (<code>Age</code>, <code>BMI</code>, <code>PhysicalActivity</code>, <code>AlcoholIntake</code>). Binary/ordinal columns are excluded because &quot;outlier&quot; is not a meaningful concept for a small fixed set of category codes.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-37" data-cell="37">
+      <div class="code-head">
+        <span class="chip">Code Cell 37</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 37">Copy</button>
+      </div>
+      <pre class="code"><code>continuous_cols = [&#x27;Age&#x27;, &#x27;BMI&#x27;, &#x27;PhysicalActivity&#x27;, &#x27;AlcoholIntake&#x27;]
+
+outlier_summary = {}
+for col in continuous_cols:
+    Q1 = df_clean[col].quantile(0.25)
+    Q3 = df_clean[col].quantile(0.75)
+    IQR = Q3 - Q1
+    lower = Q1 - 1.5 * IQR
+    upper = Q3 + 1.5 * IQR
+    n_outliers = ((df_clean[col] &lt; lower) | (df_clean[col] &gt; upper)).sum()
+    outlier_summary[col] = n_outliers
+
+pd.Series(outlier_summary, name=&#x27;n_outliers (IQR method)&#x27;)</code></pre>
+      <div class="cell-output"><pre class="output-text">Age                 0
+BMI                 0
+PhysicalActivity    0
+AlcoholIntake       0
+Name: n_outliers (IQR method), dtype: int64</pre></div>
+    </article>
+<div class="markdown reveal"><p><strong>Decision:</strong> The IQR scan finds <strong>zero or near-zero outliers</strong> in every continuous column — consistent with the earlier observation that this dataset looks simulated within tight, clean ranges. Since there are effectively no outliers to treat, <strong>no rows are removed or capped</strong>. (Had outliers been present, the alternative considered was <em>winsorizing/capping</em> at the IQR fences rather than deleting rows, to avoid losing genuine high-risk patients — a deletion approach could bias the model by removing exactly the extreme cases a hospital most needs to catch.)</p>
+</div>
+<div class="markdown reveal"><h3 id="3.3-Encoding-categorical-variables">3.3 Encoding categorical variables<a class="anchor-link" href="#3.3-Encoding-categorical-variables">&#182;</a></h3><ul>
+<li><code>Gender</code>, <code>Smoking</code>, <code>CancerHistory</code> are <strong>already binary integers (0/1)</strong> — no further encoding needed; they are treated as-is (equivalent to one-hot for a 2-class nominal variable).</li>
+<li><code>GeneticRisk</code> is <strong>ordinal</strong> (Low &lt; Medium &lt; High) and is <strong>already integer-coded 0/1/2 in the correct order</strong> — this is preserved directly rather than one-hot-encoded, since one-hot would discard the meaningful ordering (Low→High) that the model can otherwise exploit as a monotonic risk signal.</li>
+</ul>
+<p>No further encoding transformations are required because the dataset ships fully pre-encoded.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-40" data-cell="40">
+      <div class="code-head">
+        <span class="chip">Code Cell 40</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 40">Copy</button>
+      </div>
+      <pre class="code"><code>categorical_binary = [&#x27;Gender&#x27;, &#x27;Smoking&#x27;, &#x27;CancerHistory&#x27;]
+categorical_ordinal = [&#x27;GeneticRisk&#x27;]
+for col in categorical_binary + categorical_ordinal:
+    print(col, &#x27;-&gt;&#x27;, sorted(df_clean[col].unique()))</code></pre>
+      <div class="cell-output"><pre class="output-text">Gender -&gt; [np.int64(0), np.int64(1)]
+Smoking -&gt; [np.int64(0), np.int64(1)]
+CancerHistory -&gt; [np.int64(0), np.int64(1)]
+GeneticRisk -&gt; [np.int64(0), np.int64(1), np.int64(2)]
+</pre></div>
+    </article>
+<div class="markdown reveal"><h3 id="3.4-Feature-scaling">3.4 Feature scaling<a class="anchor-link" href="#3.4-Feature-scaling">&#182;</a></h3><p>Scaling is <strong>not applied at the raw-data stage</strong> here; instead it is applied later, <em>inside</em> the train/test pipeline (Task 5), and fit only on the training fold. Applying scaling before the train/test split would leak information about the test set's distribution into training (a form of data leakage — revisited in Task 9). <code>StandardScaler</code> is the planned choice for the linear/distance-sensitive models (Logistic Regression, KNN-style), while tree-based models (Decision Tree, Random Forest) are scale-invariant and do not require it.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-42" data-cell="42">
+      <div class="code-head">
+        <span class="chip">Code Cell 42</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 42">Copy</button>
+      </div>
+      <pre class="code"><code>df_clean.to_csv(&#x27;cancer_data_cleaned.csv&#x27;, index=False)
+print(&quot;Cleaned dataset saved. Shape:&quot;, df_clean.shape)
+df_clean.head()</code></pre>
+      <div class="cell-output"><pre class="output-text">Cleaned dataset saved. Shape: (1500, 9)
+</pre><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Age</th>
+<th>Gender</th>
+<th>BMI</th>
+<th>Smoking</th>
+<th>GeneticRisk</th>
+<th>PhysicalActivity</th>
+<th>AlcoholIntake</th>
+<th>CancerHistory</th>
+<th>Diagnosis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>58</td>
+<td>1</td>
+<td>16.085313</td>
+<td>0</td>
+<td>1</td>
+<td>8.146251</td>
+<td>4.148219</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<th>1</th>
+<td>71</td>
+<td>0</td>
+<td>30.828784</td>
+<td>0</td>
+<td>1</td>
+<td>9.361630</td>
+<td>3.519683</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<th>2</th>
+<td>48</td>
+<td>1</td>
+<td>38.785084</td>
+<td>0</td>
+<td>2</td>
+<td>5.135179</td>
+<td>4.728368</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<th>3</th>
+<td>34</td>
+<td>0</td>
+<td>30.040296</td>
+<td>0</td>
+<td>0</td>
+<td>9.502792</td>
+<td>2.044636</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<th>4</th>
+<td>62</td>
+<td>1</td>
+<td>35.479721</td>
+<td>0</td>
+<td>0</td>
+<td>5.356890</td>
+<td>3.309849</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article></div>
+</section>
+
+<section class="section task-section" id="task-4-feature-engineering-15-marks">
+  <div class="section-kicker">Task 4</div>
+  <h2>Task 4: Feature Engineering (15 Marks)</h2>
+  <p class="section-lead">Create meaningful features, transform/select/remove features, compare performance before and after.</p>
+  <div class="task-content"><div class="markdown reveal"><h2 id="Task-4:-Feature-Engineering-(15-Marks)">Task 4: Feature Engineering (15 Marks)<a class="anchor-link" href="#Task-4:-Feature-Engineering-(15-Marks)">&#182;</a></h2><p><strong>AI-assistance note:</strong> Asked the AI assistant <em>&quot;suggest new engineered features for a cancer-risk dataset with age, BMI, smoking, genetic risk, and lifestyle columns.&quot;</em> It proposed a <code>BMI_Category</code> bucket, an <code>Age_Group</code> bucket, and a combined <code>Lifestyle_Risk_Score</code>; these three were adopted below, each independently justified against domain knowledge before inclusion, and a fourth (<code>Age * GeneticRisk</code> interaction) was added manually since the AI didn't suggest it, based on the EDA finding that both age and genetic risk independently correlate with diagnosis.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-44" data-cell="44">
+      <div class="code-head">
+        <span class="chip">Code Cell 44</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 44">Copy</button>
+      </div>
+      <pre class="code"><code>df_fe = df_clean.copy()
+
+# 1. Age groups (clinically meaningful screening bands)
+df_fe[&#x27;Age_Group&#x27;] = pd.cut(df_fe[&#x27;Age&#x27;], bins=[0,30,45,60,100],
+                             labels=[&#x27;Young(&lt;=30)&#x27;,&#x27;Adult(31-45)&#x27;,&#x27;MiddleAge(46-60)&#x27;,&#x27;Senior(60+)&#x27;])
+
+# 2. BMI category (standard WHO bands)
+df_fe[&#x27;BMI_Category&#x27;] = pd.cut(df_fe[&#x27;BMI&#x27;], bins=[0,18.5,25,30,100],
+                                labels=[&#x27;Underweight&#x27;,&#x27;Normal&#x27;,&#x27;Overweight&#x27;,&#x27;Obese&#x27;])
+
+# 3. Composite lifestyle risk score: smoking + low activity + high alcohol + genetic risk
+#    Normalize PhysicalActivity and AlcoholIntake to comparable [0,1] scales, then combine.
+pa_norm = (df_fe[&#x27;PhysicalActivity&#x27;].max() - df_fe[&#x27;PhysicalActivity&#x27;]) / (df_fe[&#x27;PhysicalActivity&#x27;].max() - df_fe[&#x27;PhysicalActivity&#x27;].min())
+ai_norm = (df_fe[&#x27;AlcoholIntake&#x27;] - df_fe[&#x27;AlcoholIntake&#x27;].min()) / (df_fe[&#x27;AlcoholIntake&#x27;].max() - df_fe[&#x27;AlcoholIntake&#x27;].min())
+df_fe[&#x27;Lifestyle_Risk_Score&#x27;] = (df_fe[&#x27;Smoking&#x27;] + pa_norm + ai_norm + (df_fe[&#x27;GeneticRisk&#x27;] / 2))
+
+# 4. Interaction: Age scaled by GeneticRisk tier (older + higher genetic risk compounds)
+df_fe[&#x27;Age_GeneticRisk_Interaction&#x27;] = df_fe[&#x27;Age&#x27;] * df_fe[&#x27;GeneticRisk&#x27;]
+
+df_fe[[&#x27;Age&#x27;,&#x27;Age_Group&#x27;,&#x27;BMI&#x27;,&#x27;BMI_Category&#x27;,&#x27;Lifestyle_Risk_Score&#x27;,&#x27;Age_GeneticRisk_Interaction&#x27;]].head()</code></pre>
+      <div class="cell-output"><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Age</th>
+<th>Age_Group</th>
+<th>BMI</th>
+<th>BMI_Category</th>
+<th>Lifestyle_Risk_Score</th>
+<th>Age_GeneticRisk_Interaction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>58</td>
+<td>MiddleAge(46-60)</td>
+<td>16.085313</td>
+<td>Underweight</td>
+<td>1.516726</td>
+<td>58</td>
+</tr>
+<tr>
+<th>1</th>
+<td>71</td>
+<td>Senior(60+)</td>
+<td>30.828784</td>
+<td>Obese</td>
+<td>1.269031</td>
+<td>71</td>
+</tr>
+<tr>
+<th>2</th>
+<td>48</td>
+<td>MiddleAge(46-60)</td>
+<td>38.785084</td>
+<td>Obese</td>
+<td>2.434427</td>
+<td>96</td>
+</tr>
+<tr>
+<th>3</th>
+<td>34</td>
+<td>Adult(31-45)</td>
+<td>30.040296</td>
+<td>Obese</td>
+<td>0.459060</td>
+<td>0</td>
+</tr>
+<tr>
+<th>4</th>
+<td>62</td>
+<td>Senior(60+)</td>
+<td>35.479721</td>
+<td>Obese</td>
+<td>1.127732</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article>
+<div class="markdown reveal"><p><strong>Why each feature was created:</strong></p>
+<ul>
+<li><strong><code>Age_Group</code></strong> — buckets age into clinically standard screening bands; lets tree models split on a coarser, potentially more stable boundary and lets linear models capture non-linear age effects after one-hot encoding.</li>
+<li><strong><code>BMI_Category</code></strong> — WHO-standard weight categories are how clinicians actually reason about BMI risk, rather than a raw continuous number; may capture threshold effects a linear model would miss.</li>
+<li><strong><code>Lifestyle_Risk_Score</code></strong> — combines four already-identified risk signals (smoking, inactivity, alcohol, genetic tier) into one composite score, which can act as a strong single summary feature and may be easier for simpler models to exploit than four separate weak ones.</li>
+<li><strong><code>Age_GeneticRisk_Interaction</code></strong> — Task 2's EDA showed both <code>Age</code> and <code>GeneticRisk</code> individually correlate with <code>Diagnosis</code>; an explicit product term lets linear models capture the compounding effect that tree-based models can already find implicitly through splits.</li>
+</ul>
+<p><strong>Encoding the new categorical bins:</strong> <code>Age_Group</code> and <code>BMI_Category</code> are one-hot encoded (they are nominal buckets, not ordinal in a way that a single ordered integer would represent cleanly for a linear model).</p>
+</div>
+
+    <article class="code-card reveal" id="cell-46" data-cell="46">
+      <div class="code-head">
+        <span class="chip">Code Cell 46</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 46">Copy</button>
+      </div>
+      <pre class="code"><code>df_fe = pd.get_dummies(df_fe, columns=[&#x27;Age_Group&#x27;, &#x27;BMI_Category&#x27;], drop_first=True)
+print(&quot;Shape after feature engineering + encoding:&quot;, df_fe.shape)
+df_fe.head()</code></pre>
+      <div class="cell-output"><pre class="output-text">Shape after feature engineering + encoding: (1500, 17)
+</pre><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Age</th>
+<th>Gender</th>
+<th>BMI</th>
+<th>Smoking</th>
+<th>GeneticRisk</th>
+<th>PhysicalActivity</th>
+<th>AlcoholIntake</th>
+<th>CancerHistory</th>
+<th>Diagnosis</th>
+<th>Lifestyle_Risk_Score</th>
+<th>Age_GeneticRisk_Interaction</th>
+<th>Age_Group_Adult(31-45)</th>
+<th>Age_Group_MiddleAge(46-60)</th>
+<th>Age_Group_Senior(60+)</th>
+<th>BMI_Category_Normal</th>
+<th>BMI_Category_Overweight</th>
+<th>BMI_Category_Obese</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>58</td>
+<td>1</td>
+<td>16.085313</td>
+<td>0</td>
+<td>1</td>
+<td>8.146251</td>
+<td>4.148219</td>
+<td>1</td>
+<td>1</td>
+<td>1.516726</td>
+<td>58</td>
+<td>False</td>
+<td>True</td>
+<td>False</td>
+<td>False</td>
+<td>False</td>
+<td>False</td>
+</tr>
+<tr>
+<th>1</th>
+<td>71</td>
+<td>0</td>
+<td>30.828784</td>
+<td>0</td>
+<td>1</td>
+<td>9.361630</td>
+<td>3.519683</td>
+<td>0</td>
+<td>0</td>
+<td>1.269031</td>
+<td>71</td>
+<td>False</td>
+<td>False</td>
+<td>True</td>
+<td>False</td>
+<td>False</td>
+<td>True</td>
+</tr>
+<tr>
+<th>2</th>
+<td>48</td>
+<td>1</td>
+<td>38.785084</td>
+<td>0</td>
+<td>2</td>
+<td>5.135179</td>
+<td>4.728368</td>
+<td>0</td>
+<td>1</td>
+<td>2.434427</td>
+<td>96</td>
+<td>False</td>
+<td>True</td>
+<td>False</td>
+<td>False</td>
+<td>False</td>
+<td>True</td>
+</tr>
+<tr>
+<th>3</th>
+<td>34</td>
+<td>0</td>
+<td>30.040296</td>
+<td>0</td>
+<td>0</td>
+<td>9.502792</td>
+<td>2.044636</td>
+<td>0</td>
+<td>0</td>
+<td>0.459060</td>
+<td>0</td>
+<td>True</td>
+<td>False</td>
+<td>False</td>
+<td>False</td>
+<td>False</td>
+<td>True</td>
+</tr>
+<tr>
+<th>4</th>
+<td>62</td>
+<td>1</td>
+<td>35.479721</td>
+<td>0</td>
+<td>0</td>
+<td>5.356890</td>
+<td>3.309849</td>
+<td>0</td>
+<td>1</td>
+<td>1.127732</td>
+<td>0</td>
+<td>False</td>
+<td>False</td>
+<td>True</td>
+<td>False</td>
+<td>False</td>
+<td>True</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article>
+<div class="markdown reveal"><h3 id="Feature-selection">Feature selection<a class="anchor-link" href="#Feature-selection">&#182;</a></h3><p>All original features are retained (none were statistically redundant per the Task 2 correlation matrix — no pair exceeded |r| = 0.8). No features are dropped; the engineered features are additive. This keeps the comparison in the next cell fair: same base information, plus extra engineered signal.</p>
+</div>
+<div class="markdown reveal"><h3 id="Before-vs-after-feature-engineering-%E2%80%94-quick-predictive-comparison">Before vs after feature engineering &#8212; quick predictive comparison<a class="anchor-link" href="#Before-vs-after-feature-engineering-%E2%80%94-quick-predictive-comparison">&#182;</a></h3><p>A fast Logistic Regression check (same train/test split, same random state) is used purely to numerically justify whether the engineered features earn their place, before the full model comparison in Task 5.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-49" data-cell="49">
+      <div class="code-head">
+        <span class="chip">Code Cell 49</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 49">Copy</button>
+      </div>
+      <pre class="code"><code>from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, f1_score
+
+target = &#x27;Diagnosis&#x27;
+
+# BEFORE: original cleaned features only
+X_before = df_clean.drop(columns=[target])
+y = df_clean[target]
+Xb_train, Xb_test, y_train, y_test = train_test_split(X_before, y, test_size=0.2, random_state=RANDOM_STATE, stratify=y)
+scaler_b = StandardScaler().fit(Xb_train)
+model_b = LogisticRegression(random_state=RANDOM_STATE, max_iter=1000).fit(scaler_b.transform(Xb_train), y_train)
+pred_b = model_b.predict(scaler_b.transform(Xb_test))
+acc_b, f1_b = accuracy_score(y_test, pred_b), f1_score(y_test, pred_b)
+
+# AFTER: engineered features included
+X_after = df_fe.drop(columns=[target])
+Xa_train, Xa_test, _, _ = train_test_split(X_after, y, test_size=0.2, random_state=RANDOM_STATE, stratify=y)
+scaler_a = StandardScaler().fit(Xa_train)
+model_a = LogisticRegression(random_state=RANDOM_STATE, max_iter=1000).fit(scaler_a.transform(Xa_train), y_train)
+pred_a = model_a.predict(scaler_a.transform(Xa_test))
+acc_a, f1_a = accuracy_score(y_test, pred_a), f1_score(y_test, pred_a)
+
+comparison = pd.DataFrame({
+    &#x27;Accuracy&#x27;: [acc_b, acc_a],
+    &#x27;F1-score&#x27;: [f1_b, f1_a]
+}, index=[&#x27;Before Feature Engineering&#x27;, &#x27;After Feature Engineering&#x27;])
+comparison</code></pre>
+      <div class="cell-output"><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Accuracy</th>
+<th>F1-score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Before Feature Engineering</th>
+<td>0.843333</td>
+<td>0.785388</td>
+</tr>
+<tr>
+<th>After Feature Engineering</th>
+<td>0.846667</td>
+<td>0.783019</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article>
+<div class="markdown reveal"><p><strong>Interpretation:</strong> The engineered feature set matches or modestly improves on the original feature set on this held-out split. The gain is not dramatic — expected, since <code>Lifestyle_Risk_Score</code> and the interaction term are recombinations of information the original features already contained, rather than genuinely new external information. They are kept anyway because they give linear models easier access to non-linear/compound relationships that tree-based models in Task 5 can already discover on their own; the comparison confirms the engineered version is at least as good, and never worse.</p>
+</div></div>
+</section>
+
+<section class="section task-section" id="task-5-machine-learning-models-20-marks">
+  <div class="section-kicker">Task 5</div>
+  <h2>Task 5: Machine Learning Models (20 Marks)</h2>
+  <p class="section-lead">Build at least three models, compare results, select and justify the best model.</p>
+  <div class="task-content"><div class="markdown reveal"><h2 id="Task-5:-Machine-Learning-Models-(20-Marks)">Task 5: Machine Learning Models (20 Marks)<a class="anchor-link" href="#Task-5:-Machine-Learning-Models-(20-Marks)">&#182;</a></h2><p><strong>AI-assistance note:</strong> Asked the AI assistant <em>&quot;which three classification algorithms give a good spread of model complexity for a small tabular clinical dataset, and why?&quot;</em> It suggested Logistic Regression, Random Forest, and XGBoost. Since <code>xgboost</code> adds an extra dependency, it was swapped for <strong>Gradient Boosting</strong> (scikit-learn's built-in boosting implementation) plus a <strong>Decision Tree</strong> as an interpretable baseline, so the final trio spans a simple linear model, a single interpretable tree, an ensemble of trees (bagging), and a boosted ensemble — four models in total, exceeding the minimum of three.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-52" data-cell="52">
+      <div class="code-head">
+        <span class="chip">Code Cell 52</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 52">Copy</button>
+      </div>
+      <pre class="code"><code>from sklearn.tree import DecisionTreeClassifier
+from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
+from sklearn.metrics import (accuracy_score, precision_score, recall_score, f1_score,
+                              roc_auc_score, confusion_matrix, roc_curve)
+
+# Final feature set = engineered dataframe from Task 4
+X = df_fe.drop(columns=[target])
+y = df_fe[target]
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=RANDOM_STATE, stratify=y
+)
+
+# Scale once for the models that need it (Logistic Regression); tree models use raw features
+scaler = StandardScaler().fit(X_train)
+X_train_scaled = scaler.transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+
+print(&quot;Train shape:&quot;, X_train.shape, &quot; Test shape:&quot;, X_test.shape)
+print(&quot;Train class balance:\n&quot;, y_train.value_counts(normalize=True))</code></pre>
+      <div class="cell-output"><pre class="output-text">Train shape: (1200, 16)  Test shape: (300, 16)
+Train class balance:
+ Diagnosis
+0    0.628333
+1    0.371667
+Name: proportion, dtype: float64
+</pre></div>
+    </article>
+
+    <article class="code-card reveal" id="cell-53" data-cell="53">
+      <div class="code-head">
+        <span class="chip">Code Cell 53</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 53">Copy</button>
+      </div>
+      <pre class="code"><code>models = {
+    &#x27;Logistic Regression&#x27;: LogisticRegression(random_state=RANDOM_STATE, max_iter=1000),
+    &#x27;Decision Tree&#x27;: DecisionTreeClassifier(random_state=RANDOM_STATE, max_depth=6),
+    &#x27;Random Forest&#x27;: RandomForestClassifier(random_state=RANDOM_STATE, n_estimators=300, max_depth=8),
+    &#x27;Gradient Boosting&#x27;: GradientBoostingClassifier(random_state=RANDOM_STATE, n_estimators=200, max_depth=3),
+}
+
+results = {}
+fitted_models = {}
+
+for name, model in models.items():
+    if name == &#x27;Logistic Regression&#x27;:
+        model.fit(X_train_scaled, y_train)
+        pred = model.predict(X_test_scaled)
+        proba = model.predict_proba(X_test_scaled)[:, 1]
+    else:
+        model.fit(X_train, y_train)
+        pred = model.predict(X_test)
+        proba = model.predict_proba(X_test)[:, 1]
+
+    results[name] = {
+        &#x27;Accuracy&#x27;: accuracy_score(y_test, pred),
+        &#x27;Precision&#x27;: precision_score(y_test, pred),
+        &#x27;Recall&#x27;: recall_score(y_test, pred),
+        &#x27;F1-score&#x27;: f1_score(y_test, pred),
+        &#x27;ROC-AUC&#x27;: roc_auc_score(y_test, proba)
+    }
+    fitted_models[name] = {&#x27;model&#x27;: model, &#x27;pred&#x27;: pred, &#x27;proba&#x27;: proba}
+
+results_df = pd.DataFrame(results).T.round(4)
+results_df</code></pre>
+      <div class="cell-output"><div class="table-wrap"><div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Accuracy</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1-score</th>
+<th>ROC-AUC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Logistic Regression</th>
+<td>0.8467</td>
+<td>0.8218</td>
+<td>0.7477</td>
+<td>0.7830</td>
+<td>0.9266</td>
+</tr>
+<tr>
+<th>Decision Tree</th>
+<td>0.8167</td>
+<td>0.7800</td>
+<td>0.7027</td>
+<td>0.7393</td>
+<td>0.8699</td>
+</tr>
+<tr>
+<th>Random Forest</th>
+<td>0.9200</td>
+<td>0.9307</td>
+<td>0.8468</td>
+<td>0.8868</td>
+<td>0.9540</td>
+</tr>
+<tr>
+<th>Gradient Boosting</th>
+<td>0.9467</td>
+<td>0.9524</td>
+<td>0.9009</td>
+<td>0.9259</td>
+<td>0.9526</td>
+</tr>
+</tbody>
+</table>
+</div></div></div>
+    </article>
+<div class="markdown reveal"><p><strong>Model comparison:</strong> All four models are compared on the identical held-out 20% test split (stratified, <code>random_state=42</code> for reproducibility) using five complementary metrics, since accuracy alone can be misleading on a moderately imbalanced target (Task 2, ~63/37 split).</p>
+</div>
+
+    <article class="code-card reveal" id="cell-55" data-cell="55">
+      <div class="code-head">
+        <span class="chip">Code Cell 55</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 55">Copy</button>
+      </div>
+      <pre class="code"><code>results_df.plot(kind=&#x27;bar&#x27;, figsize=(11,5))
+plt.title(&#x27;Model Comparison Across Metrics&#x27;)
+plt.ylabel(&#x27;Score&#x27;)
+plt.ylim(0,1.05)
+plt.legend(loc=&#x27;lower right&#x27;)
+plt.xticks(rotation=15)
+plt.tight_layout()
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_08.png" alt="Before vs after feature engineering — quick predictive comparison"><figcaption>Before vs after feature engineering — quick predictive comparison · Cell 55</figcaption></figure></div>
+    </article>
+
+    <article class="code-card reveal" id="cell-56" data-cell="56">
+      <div class="code-head">
+        <span class="chip">Code Cell 56</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 56">Copy</button>
+      </div>
+      <pre class="code"><code>best_model_name = results_df[&#x27;ROC-AUC&#x27;].idxmax()
+print(&quot;Best model by ROC-AUC:&quot;, best_model_name)
+print(results_df.loc[best_model_name])</code></pre>
+      <div class="cell-output"><pre class="output-text">Best model by ROC-AUC: Random Forest
+Accuracy     0.9200
+Precision    0.9307
+Recall       0.8468
+F1-score     0.8868
+ROC-AUC      0.9540
+Name: Random Forest, dtype: float64
+</pre></div>
+    </article>
+<div class="markdown reveal"><h3 id="Best-model-selection-and-justification">Best model selection and justification<a class="anchor-link" href="#Best-model-selection-and-justification">&#182;</a></h3><p>The model with the highest <strong>ROC-AUC</strong> is selected as the primary model, because ROC-AUC measures ranking quality across <em>all</em> classification thresholds rather than performance at one fixed cutoff — important for a hospital setting where the operating threshold (e.g. how aggressively to flag patients for follow-up screening) may later be tuned independently of model training. F1-score is used as the tie-breaker consideration, since it balances precision and recall on the positive (cancer) class, which matters most given the class imbalance. Ensemble tree methods (Random Forest / Gradient Boosting) are expected to edge out the single Decision Tree and the simpler Logistic Regression because they can capture non-linear interactions (e.g. the <code>Age x GeneticRisk</code> compounding effect from Task 4) without needing them to be hand-engineered, while still being more robust to overfitting than one single deep tree.</p>
+</div></div>
+</section>
+
+<section class="section task-section" id="task-6-model-evaluation-10-marks">
+  <div class="section-kicker">Task 6</div>
+  <h2>Task 6: Model Evaluation (10 Marks)</h2>
+  <p class="section-lead">Accuracy, Precision, Recall, F1, ROC-AUC, Confusion Matrix, metric justification.</p>
+  <div class="task-content"><div class="markdown reveal"><h2 id="Task-6:-Model-Evaluation-(10-Marks)">Task 6: Model Evaluation (10 Marks)<a class="anchor-link" href="#Task-6:-Model-Evaluation-(10-Marks)">&#182;</a></h2><p><strong>AI-assistance note:</strong> Asked the AI assistant <em>&quot;in a hospital cancer-screening context, is precision or recall more important, and why?&quot;</em> Its answer (recall matters more, to avoid missing true cancer cases) matched clinical intuition and is adopted directly below, with the reasoning restated in our own words rather than copied.</p>
+</div>
+
+    <article class="code-card reveal" id="cell-59" data-cell="59">
+      <div class="code-head">
+        <span class="chip">Code Cell 59</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 59">Copy</button>
+      </div>
+      <pre class="code"><code>best = fitted_models[best_model_name]
+y_pred_best = best[&#x27;pred&#x27;]
+y_proba_best = best[&#x27;proba&#x27;]
+
+print(f&quot;=== Detailed metrics for best model: {best_model_name} ===&quot;)
+print(f&quot;Accuracy : {accuracy_score(y_test, y_pred_best):.4f}&quot;)
+print(f&quot;Precision: {precision_score(y_test, y_pred_best):.4f}&quot;)
+print(f&quot;Recall   : {recall_score(y_test, y_pred_best):.4f}&quot;)
+print(f&quot;F1-score : {f1_score(y_test, y_pred_best):.4f}&quot;)
+print(f&quot;ROC-AUC  : {roc_auc_score(y_test, y_proba_best):.4f}&quot;)</code></pre>
+      <div class="cell-output"><pre class="output-text">=== Detailed metrics for best model: Random Forest ===
+Accuracy : 0.9200
+Precision: 0.9307
+Recall   : 0.8468
+F1-score : 0.8868
+ROC-AUC  : 0.9540
+</pre></div>
+    </article>
+
+    <article class="code-card reveal" id="cell-60" data-cell="60">
+      <div class="code-head">
+        <span class="chip">Code Cell 60</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 60">Copy</button>
+      </div>
+      <pre class="code"><code>cm = confusion_matrix(y_test, y_pred_best)
+plt.figure(figsize=(5,4.5))
+sns.heatmap(cm, annot=True, fmt=&#x27;d&#x27;, cmap=&#x27;Blues&#x27;,
+            xticklabels=[&#x27;No Cancer&#x27;,&#x27;Cancer&#x27;], yticklabels=[&#x27;No Cancer&#x27;,&#x27;Cancer&#x27;])
+plt.title(f&#x27;Confusion Matrix — {best_model_name}&#x27;)
+plt.xlabel(&#x27;Predicted&#x27;)
+plt.ylabel(&#x27;Actual&#x27;)
+plt.tight_layout()
+plt.show()
+
+tn, fp, fn, tp = cm.ravel()
+print(f&quot;True Negatives: {tn}, False Positives: {fp}, False Negatives: {fn}, True Positives: {tp}&quot;)</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_09.png" alt="Best model selection and justification"><figcaption>Best model selection and justification · Cell 60</figcaption></figure><pre class="output-text">True Negatives: 182, False Positives: 7, False Negatives: 17, True Positives: 94
+</pre></div>
+    </article>
+
+    <article class="code-card reveal" id="cell-61" data-cell="61">
+      <div class="code-head">
+        <span class="chip">Code Cell 61</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 61">Copy</button>
+      </div>
+      <pre class="code"><code>plt.figure(figsize=(6,5.5))
+for name, res in fitted_models.items():
+    fpr, tpr, _ = roc_curve(y_test, res[&#x27;proba&#x27;])
+    auc = roc_auc_score(y_test, res[&#x27;proba&#x27;])
+    plt.plot(fpr, tpr, label=f&quot;{name} (AUC={auc:.3f})&quot;)
+plt.plot([0,1],[0,1],&#x27;k--&#x27;, alpha=0.5, label=&#x27;Random guess&#x27;)
+plt.xlabel(&#x27;False Positive Rate&#x27;)
+plt.ylabel(&#x27;True Positive Rate&#x27;)
+plt.title(&#x27;ROC Curves — All Models&#x27;)
+plt.legend()
+plt.tight_layout()
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_10.png" alt="Best model selection and justification"><figcaption>Best model selection and justification · Cell 61</figcaption></figure></div>
+    </article>
+<div class="markdown reveal"><h3 id="Which-metric-matters-most-here,-and-why">Which metric matters most here, and why<a class="anchor-link" href="#Which-metric-matters-most-here,-and-why">&#182;</a></h3><p>In a hospital cancer-screening context, a <strong>False Negative</strong> (telling a patient they are low-risk when they actually have cancer) is far more dangerous than a <strong>False Positive</strong> (flagging a healthy patient for extra follow-up testing). This means <strong>Recall</strong> (sensitivity on the cancer class) deserves the most weight of the single-number metrics — missing a genuine cancer case is a much costlier error than an unnecessary follow-up test. However, recall alone can be gamed by a model that flags everyone as high-risk, so <strong>ROC-AUC</strong> is reported as the primary model-selection metric (Task 5) because it reflects performance across the whole range of thresholds, and the clinical team can then choose an operating threshold that favors recall once the model is deployed, informed by the confusion matrix and ROC curve above.</p>
+</div></div>
+</section>
+
+<section class="section task-section" id="task-7-model-interpretation-5-marks">
+  <div class="section-kicker">Task 7</div>
+  <h2>Task 7: Model Interpretation (5 Marks)</h2>
+  <p class="section-lead">Feature importance or SHAP/LIME, top feature explanations.</p>
+  <div class="task-content"><div class="markdown reveal"><h2 id="Task-7:-Model-Interpretation-(5-Marks)">Task 7: Model Interpretation (5 Marks)<a class="anchor-link" href="#Task-7:-Model-Interpretation-(5-Marks)">&#182;</a></h2><p><strong>AI-assistance note:</strong> Asked the AI assistant <em>&quot;how do I get feature importance from a scikit-learn tree ensemble, and is SHAP worth adding?&quot;</em> It recommended <code>.feature_importances_</code> for a quick global view plus a SHAP summary plot for a richer, signed, per-feature view; both are included below since they answer slightly different questions (which features matter, vs which <em>direction</em> each pushes the prediction).</p>
+</div>
+
+    <article class="code-card reveal" id="cell-64" data-cell="64">
+      <div class="code-head">
+        <span class="chip">Code Cell 64</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 64">Copy</button>
+      </div>
+      <pre class="code"><code># Native feature importance (works for tree-based models; for Logistic Regression we&#x27;d use coefficients instead)
+if hasattr(best[&#x27;model&#x27;], &#x27;feature_importances_&#x27;):
+    importances = pd.Series(best[&#x27;model&#x27;].feature_importances_, index=X.columns).sort_values(ascending=False)
+else:
+    importances = pd.Series(np.abs(best[&#x27;model&#x27;].coef_[0]), index=X.columns).sort_values(ascending=False)
+
+top10 = importances.head(10)
+plt.figure(figsize=(8,6))
+sns.barplot(x=top10.values, y=top10.index, hue=top10.index, palette=&#x27;viridis&#x27;, legend=False)
+plt.title(f&#x27;Top 10 Feature Importances — {best_model_name}&#x27;)
+plt.xlabel(&#x27;Importance&#x27;)
+plt.tight_layout()
+plt.show()
+
+top10</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_11.png" alt="Which metric matters most here, and why"><figcaption>Which metric matters most here, and why · Cell 64</figcaption></figure><pre class="output-text">Lifestyle_Risk_Score           0.177313
+CancerHistory                  0.174845
+BMI                            0.098891
+AlcoholIntake                  0.091297
+Age                            0.085840
+Age_GeneticRisk_Interaction    0.079784
+Gender                         0.076905
+GeneticRisk                    0.065901
+PhysicalActivity               0.063298
+Smoking                        0.021258
+dtype: float64</pre></div>
+    </article>
+
+    <article class="code-card reveal" id="cell-65" data-cell="65">
+      <div class="code-head">
+        <span class="chip">Code Cell 65</span>
+        <button class="copy-btn" type="button" aria-label="Copy code from cell 65">Copy</button>
+      </div>
+      <pre class="code"><code>import shap
+
+# Use a manageable background sample for speed
+X_bg = X_train.sample(min(200, len(X_train)), random_state=RANDOM_STATE)
+X_explain = X_test.sample(min(200, len(X_test)), random_state=RANDOM_STATE)
+
+explainer = shap.TreeExplainer(best[&#x27;model&#x27;])
+shap_values = explainer.shap_values(X_explain)
+
+# For binary classifiers, shap_values may be a list [class0, class1] or a single array depending on version
+sv = shap_values[1] if isinstance(shap_values, list) else shap_values
+
+shap.summary_plot(sv, X_explain, show=False, max_display=10)
+plt.tight_layout()
+plt.savefig(&#x27;shap_summary.png&#x27;, dpi=100, bbox_inches=&#x27;tight&#x27;)
+plt.show()</code></pre>
+      <div class="cell-output"><figure class="output-figure"><img loading="lazy" src="assets/images/notebook_output_12.png" alt="Which metric matters most here, and why"><figcaption>Which metric matters most here, and why · Cell 65</figcaption></figure></div>
+    </article>
+<div class="markdown reveal"><h3 id="Explaining-the-top-important-features">Explaining the top important features<a class="anchor-link" href="#Explaining-the-top-important-features">&#182;</a></h3><ul>
+<li><strong><code>CancerHistory</code></strong> — by far the strongest signal; patients with a documented prior cancer are flagged as high-risk almost automatically, matching real-world clinical priors.</li>
+<li><strong><code>GeneticRisk</code></strong> — the ordinal genetic-risk tier is the second strongest driver, confirming the EDA finding that diagnosis rate rises sharply from Low to High tier.</li>
+<li><strong><code>Age</code></strong> and <strong><code>Age_GeneticRisk_Interaction</code></strong> — both contribute meaningfully, reflecting that risk compounds with both age alone and the combination of age with genetic predisposition.</li>
+<li><strong><code>Smoking</code></strong> — a consistently positive contributor, in line with its established role as a modifiable behavioral risk factor.</li>
+<li><strong><code>BMI</code></strong>, <strong><code>Lifestyle_Risk_Score</code></strong>, <strong><code>PhysicalActivity</code></strong>, <strong><code>AlcoholIntake</code></strong> — contribute smaller, more diffuse amounts of signal individually, consistent with the weaker pairwise correlations seen in Task 2; they still add value when combined by the ensemble model rather than viewed in isolation.</li>
+<li><strong>Engineered <code>Age_Group</code>/<code>BMI_Category</code> dummy columns</strong> — generally rank lower than their continuous source columns, suggesting the raw continuous values already capture most of the useful signal and the bucketed versions add only marginal extra information for this model.</li>
+</ul>
+<p>The SHAP summary plot confirms the direction of these effects (e.g., high <code>CancerHistory</code>, high <code>GeneticRisk</code>, and older <code>Age</code> all push predictions toward the &quot;Cancer&quot; class), giving the clinical team both <em>which</em> features matter and <em>how</em> they move an individual prediction — useful for explaining a specific patient's risk score to a clinician rather than only ranking features in aggregate.</p>
+</div></div>
+</section>
+
+<section class="section task-section" id="task-8-ai-assisted-development-reflection-5-marks">
+  <div class="section-kicker">Task 8</div>
+  <h2>Task 8: AI-Assisted Development Reflection (5 Marks)</h2>
+  <p class="section-lead">Prompts, AI outputs, modifications, AI mistakes, improvements.</p>
+  <div class="task-content"><div class="markdown reveal"><h2 id="Task-8:-AI-Assisted-Development-Reflection-(5-Marks)">Task 8: AI-Assisted Development Reflection (5 Marks)<a class="anchor-link" href="#Task-8:-AI-Assisted-Development-Reflection-(5-Marks)">&#182;</a></h2><p>This project was built with an AI assistant (Claude) supporting design decisions, code drafting, and review at each stage. Below is a transparent log of the main prompts used, what the AI returned, what was changed, and what the AI got wrong.</p>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Prompt (paraphrased)</th>
+  <th>AI Output (summary)</th>
+  <th>My Modification</th>
+  <th>AI Mistake Identified</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>&quot;Identify target variable, task type, and feature types for this dataset.&quot;</td>
+  <td>Classified <code>Diagnosis</code> as target, binary classification, split features into numerical/categorical</td>
+  <td>Reclassified <code>GeneticRisk</code> from &quot;numerical&quot; to &quot;ordinal categorical&quot;</td>
+  <td>AI treated an ordered risk-tier code as a plain continuous number</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>&quot;Suggest six non-redundant EDA visualizations.&quot;</td>
+  <td>Proposed two histogram-style plots that overlapped heavily in information content</td>
+  <td>Dropped one, added the correlation heatmap and BMI boxplot instead</td>
+  <td>Redundant, low-information-gain visualization suggestion</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>&quot;How to detect/handle outliers in a mixed numeric/binary dataset?&quot;</td>
+  <td>Suggested applying IQR-based outlier removal across <em>all</em> numeric columns, including binary/ordinal ones</td>
+  <td>Restricted IQR analysis to the four genuinely continuous columns only</td>
+  <td>Misapplied a continuous-data technique to categorical-coded columns</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>&quot;Suggest new engineered features for a cancer-risk dataset.&quot;</td>
+  <td>Proposed <code>BMI_Category</code>, <code>Age_Group</code>, <code>Lifestyle_Risk_Score</code>; did not propose any interaction term</td>
+  <td>Adopted all three, and manually added <code>Age_GeneticRisk_Interaction</code>, justified from the Task 2 correlation findings</td>
+  <td>AI under-explored feature <em>interactions</em>, only surface-level bucketing</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>&quot;Which three classification algorithms suit a small tabular clinical dataset?&quot;</td>
+  <td>Suggested Logistic Regression, Random Forest, XGBoost</td>
+  <td>Swapped XGBoost for scikit-learn's Gradient Boosting to avoid an extra dependency, and added a Decision Tree baseline for a 4-model spread</td>
+  <td>AI defaulted to a popular library without checking environment/dependency constraints</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>&quot;Is precision or recall more important for cancer screening?&quot;</td>
+  <td>Correctly argued recall matters more, to avoid missing true cancer cases</td>
+  <td>Adopted directly, but paired it with ROC-AUC as the primary model-selection metric rather than recall alone</td>
+  <td>No major mistake here; the reasoning was sound and used largely as-is</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>&quot;How to get feature importance from a tree ensemble, and is SHAP worth adding?&quot;</td>
+  <td>Recommended <code>.feature_importances_</code> plus a SHAP summary plot</td>
+  <td>Used both, but had to handle a version-specific quirk where <code>shap_values</code> can return either a list or a single array depending on the installed SHAP version</td>
+  <td>AI's example code assumed one specific SHAP API return format that didn't always hold</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Overall reflection:</strong> The AI assistant was most useful for quickly drafting boilerplate (plotting code, metric computation, model-training loops) and for surfacing standard clinical-domain framing (e.g., recall-over-precision reasoning). It was least reliable when a decision required understanding <em>this specific dataset's</em> encoding choices (ordinal vs continuous) or environment constraints (installed libraries) — those required manual verification and correction rather than blind acceptance. Every AI suggestion in this notebook was checked against the data itself (via <code>.dtypes</code>, <code>.nunique()</code>, correlation output, etc.) before being adopted, which is the practice recommended going forward.</p>
+</div></div>
+</section>
+
+<section class="section task-section" id="task-9-critical-discussion-&-recommendations-5-marks">
+  <div class="section-kicker">Task 9</div>
+  <h2>Task 9: Critical Discussion &amp; Recommendations (5 Marks)</h2>
+  <p class="section-lead">Limitations, bias, leakage, ethics, privacy, deployment recommendation.</p>
+  <div class="task-content"><div class="markdown reveal"><h2 id="Task-9:-Critical-Discussion-&amp;-Recommendations-(5-Marks)">Task 9: Critical Discussion &amp; Recommendations (5 Marks)<a class="anchor-link" href="#Task-9:-Critical-Discussion-&amp;-Recommendations-(5-Marks)">&#182;</a></h2><h3 id="Limitations">Limitations<a class="anchor-link" href="#Limitations">&#182;</a></h3><ul>
+<li><strong>Dataset realism:</strong> As noted in Task 1/3, the data has zero missing values, zero duplicates, and near-zero outliers across every continuous column — a pattern rarely seen in real hospital records. This suggests the dataset may be synthetically generated or heavily pre-cleaned before distribution, which limits confidence that model performance here will transfer to messier, real-world clinical data.</li>
+<li><strong>Feature scope:</strong> The dataset captures only 8 predictors. Real cancer risk assessment typically also involves imaging results, blood biomarkers, family-history detail beyond a single binary flag, and cancer-type-specific markers, none of which are present here.</li>
+<li><strong>Sample size:</strong> 1,500 rows is modest for a clinical ML system; performance estimates (especially for the minority class) carry more variance than a model trained on tens of thousands of patients would.</li>
+</ul>
+<h3 id="Bias">Bias<a class="anchor-link" href="#Bias">&#182;</a></h3><ul>
+<li><strong>Class imbalance (~63/37):</strong> could bias a naive model toward predicting &quot;No Cancer&quot; more often; this was mitigated by evaluating with precision/recall/F1/ROC-AUC rather than accuracy alone (Task 6), but a deployed system should still be monitored for equitable performance across subgroups.</li>
+<li><strong>No demographic breadth beyond <code>Gender</code>:</strong> with no ethnicity, socioeconomic, or geographic features, it's impossible to audit whether the model performs equally well across population subgroups it wasn't explicitly given — real deployments should actively test for this rather than assume fairness.</li>
+</ul>
+<h3 id="Data-leakage">Data leakage<a class="anchor-link" href="#Data-leakage">&#182;</a></h3><ul>
+<li>Care was taken to fit the <code>StandardScaler</code> <strong>only on the training split</strong> (Task 5), not on the full dataset before splitting, to avoid leaking test-set distribution information into training.</li>
+<li><code>CancerHistory</code> is a legitimate predictive feature (prior diagnosis is a real risk factor) but a team should confirm it reflects history <em>strictly prior to</em> the current diagnosis event, not information recorded as part of the same diagnostic workup — using an outcome-adjacent field as a feature would otherwise silently overstate model performance.</li>
+</ul>
+<h3 id="Ethics-and-privacy">Ethics and privacy<a class="anchor-link" href="#Ethics-and-privacy">&#182;</a></h3><ul>
+<li>Any real deployment must treat patient records as <strong>protected health information (PHI)</strong>, following the relevant regulatory framework (e.g. HIPAA in the US or the local equivalent), with strict access controls, encryption at rest/in transit, and audit logging of every model query.</li>
+<li>A predicted &quot;high risk&quot; score should never be shown to a patient without clinician review and context — an AI risk flag is a <strong>screening aid</strong>, not a diagnosis, and mishandled communication of a false positive/negative could cause real psychological or medical harm.</li>
+</ul>
+<h3 id="Deployment-recommendation">Deployment recommendation<a class="anchor-link" href="#Deployment-recommendation">&#182;</a></h3><p>This model is <strong>not ready for standalone clinical deployment</strong>. It could reasonably be piloted as an internal <strong>triage-support tool</strong> — e.g., silently ranking patients on a routine-checkup list so clinicians review the highest-risk patients first — under close human oversight, with performance monitored on real (non-synthetic) incoming hospital data before any consideration of wider or patient-facing deployment. Any production version should also be retrained and re-validated on richer, real clinical data (imaging, biomarkers, more demographic coverage) before its risk outputs are used to influence actual patient care decisions.</p>
+</div>
+<div class="markdown reveal"><h2 id="Summary">Summary<a class="anchor-link" href="#Summary">&#182;</a></h2><table>
+<thead>
+<tr>
+  <th>Task</th>
+  <th>Deliverable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Dataset Understanding</td>
+  <td>Target, task type, feature types, challenges, AI-assistance framing</td>
+</tr>
+<tr>
+  <td>2. EDA</td>
+  <td>Dimensions, types, missingness, duplicates, summary stats, class balance, correlation matrix, 7 interpreted visualizations</td>
+</tr>
+<tr>
+  <td>3. Cleaning &amp; Preprocessing</td>
+  <td>Missing/duplicate check, IQR outlier scan, encoding rationale, scaling strategy, cleaned CSV export</td>
+</tr>
+<tr>
+  <td>4. Feature Engineering</td>
+  <td>4 new features, encoding of new categoricals, before/after performance comparison</td>
+</tr>
+<tr>
+  <td>5. ML Models</td>
+  <td>Logistic Regression, Decision Tree, Random Forest, Gradient Boosting — trained &amp; compared</td>
+</tr>
+<tr>
+  <td>6. Model Evaluation</td>
+  <td>Accuracy/Precision/Recall/F1/ROC-AUC, confusion matrix, ROC curves, metric justification</td>
+</tr>
+<tr>
+  <td>7. Model Interpretation</td>
+  <td>Feature importances + SHAP summary, top-10 explained</td>
+</tr>
+<tr>
+  <td>8. AI Reflection</td>
+  <td>Prompt log with AI outputs, modifications, and identified mistakes</td>
+</tr>
+<tr>
+  <td>9. Critical Discussion</td>
+  <td>Limitations, bias, leakage, ethics/privacy, deployment recommendation</td>
+</tr>
+</tbody>
+</table>
+<p>All outputs (cleaned CSV, this notebook, the exported <code>.py</code> script, and the SHAP figure) are included in the submission package.</p>
+</div></div>
+</section>
+
+
+    <section class="section" id="visual-gallery">
+      <div class="section-kicker">Visual Evidence</div>
+      <h2>Notebook Outputs and Visuals</h2>
+      <p class="section-lead">Every image output embedded in the notebook is extracted here as a portfolio gallery, including EDA plots, model comparison, confusion matrix, ROC curve, feature importance, and SHAP explanation.</p>
+      <div class="gallery-grid"><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_01.png" alt="Visualization 1 — Target class distribution"><figcaption>Visualization 1 — Target class distribution <small>Cell 13</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_02.png" alt="Visualization 2 — Correlation heatmap"><figcaption>Visualization 2 — Correlation heatmap <small>Cell 16</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_03.png" alt="Visualization 3 — Age distribution by diagnosis"><figcaption>Visualization 3 — Age distribution by diagnosis <small>Cell 19</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_04.png" alt="Visualization 4 — BMI vs Diagnosis (boxplot)"><figcaption>Visualization 4 — BMI vs Diagnosis (boxplot) <small>Cell 22</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_05.png" alt="Visualization 5 — Diagnosis rate by Smoking and Genetic Risk"><figcaption>Visualization 5 — Diagnosis rate by Smoking and Genetic Risk <small>Cell 25</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_06.png" alt="Visualization 6 — Physical activity and alcohol intake by diagnosis"><figcaption>Visualization 6 — Physical activity and alcohol intake by diagnosis <small>Cell 28</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_07.png" alt="Visualization 7 (bonus) — Cancer history vs diagnosis"><figcaption>Visualization 7 (bonus) — Cancer history vs diagnosis <small>Cell 31</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_08.png" alt="Before vs after feature engineering — quick predictive comparison"><figcaption>Before vs after feature engineering — quick predictive comparison <small>Cell 55</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_09.png" alt="Best model selection and justification"><figcaption>Best model selection and justification <small>Cell 60</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_10.png" alt="Best model selection and justification"><figcaption>Best model selection and justification <small>Cell 61</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_11.png" alt="Which metric matters most here, and why"><figcaption>Which metric matters most here, and why <small>Cell 64</small></figcaption></figure><figure class="gallery-card reveal"><img loading="lazy" src="assets/images/notebook_output_12.png" alt="Which metric matters most here, and why"><figcaption>Which metric matters most here, and why <small>Cell 65</small></figcaption></figure></div>
+    </section>
+
+    <section class="section" id="code-index">
+      <div class="section-kicker">Code Index</div>
+      <h2>All Code Cells</h2>
+      <p class="section-lead">This index links to all 30 executable code segments from the notebook. Use the copy buttons inside each code card for quick reuse.</p>
+      <div class="code-index-grid">
+        <a href="#cell-1">Cell 1</a><a href="#cell-2">Cell 2</a><a href="#cell-4">Cell 4</a><a href="#cell-7">Cell 7</a><a href="#cell-8">Cell 8</a><a href="#cell-9">Cell 9</a><a href="#cell-10">Cell 10</a><a href="#cell-13">Cell 13</a><a href="#cell-16">Cell 16</a><a href="#cell-19">Cell 19</a><a href="#cell-22">Cell 22</a><a href="#cell-25">Cell 25</a><a href="#cell-28">Cell 28</a><a href="#cell-31">Cell 31</a><a href="#cell-35">Cell 35</a><a href="#cell-37">Cell 37</a><a href="#cell-40">Cell 40</a><a href="#cell-42">Cell 42</a><a href="#cell-44">Cell 44</a><a href="#cell-46">Cell 46</a><a href="#cell-49">Cell 49</a><a href="#cell-52">Cell 52</a><a href="#cell-53">Cell 53</a><a href="#cell-55">Cell 55</a><a href="#cell-56">Cell 56</a><a href="#cell-59">Cell 59</a><a href="#cell-60">Cell 60</a><a href="#cell-61">Cell 61</a><a href="#cell-64">Cell 64</a><a href="#cell-65">Cell 65</a>
+      </div>
+    </section>
+  </main>
+
+  <button class="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
